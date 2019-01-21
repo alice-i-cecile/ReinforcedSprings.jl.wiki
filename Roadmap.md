@@ -14,5 +14,6 @@
 14. Automatically decompose tasks and identify symmetry for reinforcement learning
 15. Dynamical systems analysis to inform robustness and neuroplasticity
 16. Reinforcement learning can add and remove points and springs
+17. 3D view and physics
 
-Current progress: stage 2! 
+Current progress: stage 3 complete! 
