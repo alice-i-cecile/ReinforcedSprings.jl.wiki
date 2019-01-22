@@ -16,4 +16,4 @@
 16. Reinforcement learning can add and remove points and springs
 17. 3D view and physics
 
-Current progress: stage 3 complete! 
+Current progress: stage 4 complete! 
