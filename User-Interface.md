@@ -42,6 +42,7 @@ Multiple points selected -> summary statistics for points and springs, aggregate
 
 ## Interaction
 - node selection with left click, control and shift
+- lasso style multiselect
 - add node by clicking in empty space
 - add connection by right clicking when more than one node selected
 - reset + save as starting position
