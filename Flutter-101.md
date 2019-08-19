@@ -8,6 +8,8 @@ Swap to master, then update: https://github.com/flutter/flutter/wiki/Flutter-bui
 
 https://github.com/flutter/flutter/wiki/Desktop-shells
 
+Clone https://github.com/google/flutter-desktop-embedding, then `flutter run` in the `example` folder.
+
 # Intercommunication
 https://flutter.dev/docs/development/platform-integration/platform-channels
 
