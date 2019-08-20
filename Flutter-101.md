@@ -1,6 +1,8 @@
 # Hello World
 https://flutter.dev/docs/get-started/install
 
+https://flutter.dev/docs/get-started/test-drive?tab=terminal
+
 # Desktop
 Swap to master, then update: https://github.com/flutter/flutter/wiki/Flutter-build-release-channels
 
