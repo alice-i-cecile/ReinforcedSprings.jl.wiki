@@ -39,3 +39,7 @@ https://developers.google.com/protocol-buffers/docs/darttutorial
 # Animation
 
 https://flutter.dev/docs/cookbook/animation/physics-simulation
+
+# Resources
+https://flutter.dev/docs/cookbook
+https://api.flutter.dev/
