@@ -25,3 +25,7 @@ https://flutter.dev/docs/development/platform-integration/platform-channels
 
 https://github.com/JuliaIO/ProtoBuf.jl
 https://developers.google.com/protocol-buffers/docs/darttutorial
+
+# Animation
+
+https://flutter.dev/docs/cookbook/animation/physics-simulation
