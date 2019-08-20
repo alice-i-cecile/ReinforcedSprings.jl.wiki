@@ -12,6 +12,14 @@ Clone https://github.com/google/flutter-desktop-embedding, then `flutter run` in
 
 In order to get support for desktop, copy the most recent `linux`, `macos` and `windows` folders from that example folder into your Flutter project.
 
+# Dependency management
+
+Add packages to `pubspec.yaml`
+
+Install packages with `flutter pub get`
+
+Import packages with `import 'package:PACKAGE';`
+
 # Intercommunication
 https://flutter.dev/docs/development/platform-integration/platform-channels
 
