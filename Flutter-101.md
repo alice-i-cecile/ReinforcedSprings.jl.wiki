@@ -12,6 +12,16 @@ Clone https://github.com/google/flutter-desktop-embedding, then `flutter run` in
 
 In order to get support for desktop, copy the most recent `linux`, `macos` and `windows` folders from that example folder into your Flutter project.
 
+Your main startup function must override the target platform in order to build properly. To do so:
+
+
+`import 'package:flutter/foundation.dart'
+    show debugDefaultTargetPlatformOverride;`
+
+Then before creating the app:
+  `debugDefaultTargetPlatformOverride = TargetPlatform.fuchsia;`
+
+
 # Dependency management
 
 Add packages to `pubspec.yaml`
