@@ -20,11 +20,13 @@ Multiple points selected -> summary statistics for points and springs, aggregate
 - add springs
 - regular complete polygon graphs
 - regular nearest neighbour polygon graphs
+- add selection to premades
 
 ### Tools
 - rotate
 - mirror
 - connect selected
+- selection management
 
 ## Display
 Same graphical presentation as play area, but time is frozen and interaction modes are different. Play state is not transferred, and reset every time something changes in Build.
