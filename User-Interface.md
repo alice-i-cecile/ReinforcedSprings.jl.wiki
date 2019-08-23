@@ -2,12 +2,11 @@ Three modes: build, play and learn. Toggle between them as tabs.
 
 # Build mode
 
-## Information panel
+## Panel
 
-### Settings tab
+### Properties
 - properties of contraption as a whole
 - properties of selected point(s) and dependent springs
-- environmental settings
 
 Change parameters using this interface.
 
@@ -33,13 +32,11 @@ Same graphical presentation as play area, but time is frozen and interaction mod
 - reset + save as starting position
 - Ctrl + A to select all nodes
 
-
-
 # Play mode
 
-## Statics
+## Panel
 
-### Environment settings
+### Environment
 - gravity
 - elasticity
 
