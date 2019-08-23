@@ -15,11 +15,16 @@ Point selected -> exact settings for point
 Two points selected -> exact settings for spring connecting them
 Multiple points selected -> summary statistics for points and springs, aggregate settings changes by rescaling
 
-### Premades tab
+### Premades
 - create points
 - add springs
 - regular complete polygon graphs
 - regular nearest neighbour polygon graphs
+
+### Tools
+- rotate
+- mirror
+- connect selected
 
 ## Display
 Same graphical presentation as play area, but time is frozen and interaction modes are different. Play state is not transferred, and reset every time something changes in Build.
@@ -31,6 +36,7 @@ Same graphical presentation as play area, but time is frozen and interaction mod
 - add connection by right clicking when more than one node selected
 - reset + save as starting position
 - Ctrl + A to select all nodes
+- standard cut, copy, paste
 
 # Play mode
 
