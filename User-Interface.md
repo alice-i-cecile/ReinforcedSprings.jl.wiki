@@ -36,9 +36,10 @@ Same graphical presentation as play area, but time is frozen and interaction mod
 
 ## Panel
 
-### Environment
-- gravity
-- elasticity
+### Settings
+- engine selection
+- accuracy vs. performance trade-off
+- graphical settings
 
 ### Information
 - hotkeys and interaction behaviour
