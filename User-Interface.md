@@ -2,7 +2,7 @@ Three modes: build, play and learn. Toggle between them as tabs.
 
 # Build mode
 
-## Panel
+## Interface
 
 ### Properties
 - properties of contraption as a whole
@@ -43,7 +43,7 @@ Same graphical presentation as play area, but time is frozen and interaction mod
 
 # Play mode
 
-## Panel
+## Interface
 
 ### Settings
 - engine selection
