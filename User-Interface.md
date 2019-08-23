@@ -37,6 +37,7 @@ Same graphical presentation as play area, but time is frozen and interaction mod
 - reset + save as starting position
 - Ctrl + A to select all nodes
 - standard cut, copy, paste
+- Escape to clear selection
 
 # Play mode
 
